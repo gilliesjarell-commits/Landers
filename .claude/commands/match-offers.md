@@ -1,0 +1,15 @@
+---
+description: Match a niche to relevant CPA or affiliate offers and verify approval and allowed traffic before any campaign launch
+argument-hint: <niche or campaign-slug> [platform] [country]
+disable-model-invocation: true
+---
+
+Match offers to $ARGUMENTS. Read CLAUDE.md and _organic/README.md. Ask for the intended niche, country, channel and audience if unclear. Use the owner's existing offer library, network dashboard details, or private offer export only when supplied or authorized. If no approved offers are available, research publicly documented programs and label them prospects (not approved offers). Do not apply to networks, scrape private dashboards, submit leads or invent affiliate links.
+
+1. Search or inspect authoritative program/network terms. For each relevant offer, record program/network, vertical, geographic and device eligibility, conversion event, payout and currency if known, approval status, allowed traffic and placements, restrictions (incentives, email, paid vs organic social, bridge pages, claims, trademark bidding), tracking/sub-ID requirements, and date/source for each key fact. Treat missing or outdated terms as unknown; do not infer permission from an offer listing.
+2. Compare candidate audience/offer fit, evidence of intent, creative fit, compliance and payout terms. Distinguish network approval from approval of the specific offer and traffic method. Use factual, contemporaneous terms; reported EPC/payout is not an earnings forecast. Do not invent offers, performance, approval or restrictions.
+3. Put candidates into three groups: Eligible for review (specific offer approval, geography and intended placement verified), Pending verification (missing confirmation, no affiliate CTA), or Excluded (not a fit or explicitly disallowed). Within eligible candidates rank by audience relevance, realistic content fit and documented terms, not payout alone. If no eligible candidate exists, recommend a noncommercial educational pilot and specify what to ask the network.
+4. Provide the exact fields to add in Command Center's Offer library: name, network, vertical, payout, status, verified allowed traffic, link and notes; leave unknown link/payout blank or clearly unknown and do not mark approved without evidence. Keep personal affiliate URLs, tokens, private dashboards and terms not meant for public distribution out of repository files and public outputs.
+5. For the recommended verified offer, propose a campaign slug, audience-aligned publisher/topic, three original hooks and a tracking validation checklist. Proceed to /find-outliers <topic> <platform>. Explain that /launch-offer may generate paid assets and push publicly; ask the owner separately before any spending or deployment.
+
+Return a shortlist with sources and dates, a permission/approval checklist and next action. Save a private draft only when asked, under .organic-local/ with a unique filename. Never commit, push, generate paid assets, submit applications, publish, or send traffic.
