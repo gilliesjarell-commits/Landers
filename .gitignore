@@ -1,0 +1,5 @@
+# Private local campaign plans and generated drafts; never publish as GitHub Pages.
+.organic-local/
+.env
+.env.*
+!.env.example
