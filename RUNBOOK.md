@@ -68,3 +68,6 @@ traffic needs none).
    disclaimer lines.
 4. Installing a Meta Pixel or Google tag? Ask Claude to list it in the campaign's privacy.html.
 These are starting templates, not legal advice: have a lawyer review them before you scale.
+
+## Organic content (6PM Lab)
+See `_organic/README.md` for the draft-only organic workflow, existing campaign links, and the five new content commands. Use `/launch-organic <slug>` to start private planning without spending MuAPI credits or publishing. This does not replace the existing paid campaign commands.
